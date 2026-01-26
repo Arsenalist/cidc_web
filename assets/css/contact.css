@@ -1,0 +1,6 @@
+a {
+  color: #364d59;
+}
+a:hover {
+  text-decoration: underline;
+}

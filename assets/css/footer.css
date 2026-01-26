@@ -1,0 +1,25 @@
+.content p{
+    font-size: 18px !important;
+}   
+
+.footer-info i.fa {
+    color: #999;
+}
+.footer-info .phone{
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+
+.footer-info .phone a, .footer-info .email a{
+    color: #fff;
+}
+
+.footer-info .phone a:hover, .footer-info .email a:hover{
+    text-decoration: underline;
+}
+
+.contact-info div {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+}
