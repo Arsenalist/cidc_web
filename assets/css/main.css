@@ -386,6 +386,11 @@ section {
   }
 }
 
+.header .logo .logo_CIDC--full:hover,
+.header .logo .logo_CIDC--mobile:hover {
+  text-decoration: none;
+}
+
 .header .logo .logo_CIDC--mobile {
   display: none;
   @media (max-width: 1000px) {
