@@ -351,14 +351,20 @@ section {
 .header {
   z-index: 997;
   position: sticky;
+  top: 0;
   background-color: #fff;
   border-bottom: 1px solid rgba(0, 0, 0, 0.08);
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
   height: 92px;
   width: 100%;
+  transition: top 0.3s ease-in-out;
   h1 {
     margin-bottom: 0 !important;
   }
+}
+
+.header.header-hidden {
+  top: -100px !important;
 }
 
 .header .logo {
