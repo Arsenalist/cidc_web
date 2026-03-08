@@ -209,4 +209,26 @@ document.addEventListener('DOMContentLoaded', () => {
     aos_init();
   });
 
+  /**
+   * Smart sticky header
+   */
+  const selectHeader = document.querySelector('#header');
+  if (selectHeader) {
+    let lastScrollY = window.scrollY;
+    
+    window.addEventListener('scroll', () => {
+      let currentScrollY = window.scrollY;
+      
+      if (currentScrollY > lastScrollY && currentScrollY > 100) {
+        // Scrolling down & past header height -> hide it
+        selectHeader.classList.add('header-hidden');
+      } else {
+        // Scrolling up -> show it
+        selectHeader.classList.remove('header-hidden');
+      }
+      
+      lastScrollY = currentScrollY;
+    });
+  }
+
 });
