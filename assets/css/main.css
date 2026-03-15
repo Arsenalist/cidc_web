@@ -1159,6 +1159,35 @@ section {
   line-height: 1.6;
 }
 
+.projects-cta-btn {
+  display: inline-block;
+  padding: 14px 40px;
+  background: var(--color-primary);
+  color: #fff;
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  letter-spacing: 0.5px;
+}
+
+.projects-cta-btn:hover {
+  background: color-mix(in srgb, var(--color-primary), black 15%);
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.projects-cta-btn i {
+  margin-left: 8px;
+  transition: transform 0.3s ease;
+}
+
+.projects-cta-btn:hover i {
+  transform: translateX(4px);
+}
+
 /*--------------------------------------------------------------
 # Testimonials Section
 --------------------------------------------------------------*/
