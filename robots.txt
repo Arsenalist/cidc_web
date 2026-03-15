@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.candesignconsulting.com/sitemap.xml
+
+# Disallow admin and template pages
+Disallow: /sample-inner-page.html
+Disallow: /blog.html
+Disallow: /blog-details.html
+Disallow: /service-details.html
