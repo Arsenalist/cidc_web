@@ -700,6 +700,193 @@ section {
   font-size: 14px;
 }
 
+/* --- CIDC Intro Card --- */
+.cidc-intro-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 35px 30px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(0, 0, 0, 0.04);
+  height: 100%;
+}
+
+.cidc-intro-card p {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #444;
+  margin-bottom: 25px;
+}
+
+.cidc-intro-badge {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: linear-gradient(135deg, #e8f5e9, #c8e6c9);
+  padding: 14px 20px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  border: 1px solid rgba(46, 125, 50, 0.15);
+}
+
+.cidc-intro-badge i {
+  font-size: 28px;
+  color: #2e7d32;
+}
+
+.cidc-intro-badge .badge-label {
+  display: block;
+  font-weight: 700;
+  font-size: 14px;
+  color: #2e7d32;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.cidc-intro-badge .badge-number {
+  display: block;
+  font-size: 13px;
+  color: #555;
+  margin-top: 2px;
+}
+
+.cidc-intro-stats {
+  display: flex;
+  gap: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+}
+
+.cidc-stat {
+  flex: 1;
+  text-align: center;
+}
+
+.cidc-stat-number {
+  display: block;
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--color-primary);
+  line-height: 1.1;
+}
+
+.cidc-stat-label {
+  display: block;
+  font-size: 12px;
+  color: #888;
+  margin-top: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* --- Discipline Cards --- */
+.discipline-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(0, 0, 0, 0.04);
+  height: 100%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.discipline-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.12);
+}
+
+.discipline-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 22px;
+  padding-bottom: 16px;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.discipline-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--color-primary), color-mix(in srgb, var(--color-primary), black 20%));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.discipline-icon i {
+  font-size: 22px;
+  color: #fff;
+}
+
+.discipline-icon.secondary {
+  background: linear-gradient(135deg, #5c6bc0, #3949ab);
+}
+
+.discipline-header h4 {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-secondary);
+  margin: 0;
+}
+
+.discipline-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.discipline-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: #f8f9fa;
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.discipline-item:hover {
+  background: #eef2ff;
+  transform: translateX(4px);
+}
+
+.discipline-item i {
+  font-size: 18px;
+  color: var(--color-primary);
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.discipline-secondary .discipline-item i {
+  color: #5c6bc0;
+}
+
+.discipline-item span {
+  font-size: 14px;
+  color: #333;
+  line-height: 1.5;
+}
+
+@media (max-width: 991px) {
+  .discipline-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 767px) {
+  .cidc-intro-stats {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .cidc-stat {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-align: left;
+  }
+}
+
 .get-started .php-email-form {
   background: #fff;
   padding: 30px;
@@ -1193,6 +1380,7 @@ section {
 --------------------------------------------------------------*/
 .testimonials .testimonial-wrap {
   padding-left: 50px;
+  height: 100%;
 }
 
 .testimonials .testimonials-carousel,
@@ -1200,14 +1388,21 @@ section {
   overflow: hidden;
 }
 
+.testimonials .swiper-slide {
+  height: auto;
+}
+
 .testimonials .testimonial-item {
   box-sizing: content-box;
   padding: 30px 30px 30px 60px;
   margin: 0 15px 30px 0;
-  min-height: 200px;
+  min-height: 350px;
   box-shadow: 0px 2px 20px rgba(82, 86, 94, 0.1);
   position: relative;
   background: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
 .testimonials .testimonial-item .testimonial-img {
@@ -1264,6 +1459,7 @@ section {
 .testimonials .testimonial-item p {
   font-style: italic;
   margin: 15px auto 15px auto;
+  flex-grow: 1;
 }
 
 .testimonials .swiper-pagination {
@@ -1432,13 +1628,14 @@ section {
 .about ul li {
   padding: 5px 0;
   display: flex;
-  align-items: center;
+  align-items: flex-start;
 }
 
 .about ul i {
   font-size: 20px;
   margin-right: 4px;
   color: var(--color-primary);
+  margin-top: 2px;
 }
 
 .about .watch-video i {
@@ -2076,7 +2273,7 @@ section {
   inset: 0;
   background-size: cover;
   background-position: center;
-  background-repeat: no-repeat;
+  background-color: #1a1a1a;
   overflow: hidden;
   z-index: 1;
   transition-duration: 0.4s;
