@@ -3197,8 +3197,28 @@ section {
 }
 
 .footer .footer-content .social-links a:hover {
-  background: var(--color-primary);
   text-decoration: none;
+}
+
+.footer .footer-content .social-links a:has(.bi-twitter):hover,
+.footer .footer-content .social-links a:has(.fa-twitter):hover,
+.footer .footer-content .social-links a:has(.fa-x-twitter):hover {
+  background: #1DA1F2;
+}
+
+.footer .footer-content .social-links a:has(.bi-facebook):hover,
+.footer .footer-content .social-links a:has(.fa-facebook):hover {
+  background: #1877F2;
+}
+
+.footer .footer-content .social-links a:has(.bi-instagram):hover,
+.footer .footer-content .social-links a:has(.fa-instagram):hover {
+  background: #E4405F;
+}
+
+.footer .footer-content .social-links a:has(.bi-linkedin):hover,
+.footer .footer-content .social-links a:has(.fa-linkedin):hover {
+  background: #0A66C2;
 }
 
 .footer .footer-content h4 {
