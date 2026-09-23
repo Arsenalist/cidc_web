@@ -2213,6 +2213,67 @@ section {
   color: var(--color-primary);
 }
 
+.service-details .col-lg-8 h3 + p {
+  margin-top: 10px;
+}
+
+.service-details .pump-gallery {
+  display: grid;
+  gap: 20px;
+  margin: 25px 0 40px;
+}
+
+.service-details .pump-gallery--portrait,
+.service-details .pump-gallery--landscape {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.service-details .pump-figure {
+  margin: 0;
+}
+
+.service-details .pump-figure a {
+  display: block;
+  overflow: hidden;
+  border-radius: 6px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.service-details .pump-figure img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.service-details .pump-figure a:hover img {
+  transform: scale(1.04);
+}
+
+.service-details .pump-gallery--portrait .pump-figure a {
+  aspect-ratio: 3 / 4;
+}
+
+.service-details .pump-gallery--landscape .pump-figure a {
+  aspect-ratio: 16 / 10;
+}
+
+.service-details .pump-figure figcaption {
+  margin-top: 10px;
+  font-size: 14px;
+  color: var(--color-secondary);
+  border-left: 3px solid var(--color-primary);
+  padding-left: 10px;
+}
+
+@media (max-width: 575px) {
+  .service-details .pump-gallery--portrait,
+  .service-details .pump-gallery--landscape {
+    grid-template-columns: 1fr;
+  }
+}
+
 /*--------------------------------------------------------------
 # Contact Section
 --------------------------------------------------------------*/
